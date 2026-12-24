@@ -110,7 +110,7 @@ undergrad:
   - name: Jihu Cha
     email: stark0809
     image: members/stark0809.jpg
-    interests: Embedded Systems Security, Side-channel Attacks, IoT Security
+    interests: Embedded Systems Security, Side-channel Attacks, IoMT Security
     links:
       homepage: https://www.notion.so/CV-304f5ee55a8a80b1b684fbd8402aaf87
   - name: Minchan Seo
